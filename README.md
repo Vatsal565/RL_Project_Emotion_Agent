@@ -231,23 +231,6 @@ MARL-EEG converges faster and to a significantly higher reward plateau compared 
 
 ---
 
-## Citation
-
-If you find this work useful, please cite:
-
-```bibtex
-@article{dharodiya2026marleeg,
-  title   = {Cooperative Multi-Agent Reinforcement Learning with Hyperbolic Prototypes
-             for Continuous EEG-Based Emotion Recognition on SEED-IV},
-  author  = {Dharodiya, Aksh and Gandhi, Miten Jatin and Bateriwala, Vatsal},
-  journal = {Preprint},
-  year    = {2026},
-  note    = {Department of Artificial Intelligence, SVNIT Surat}
-}
-```
-
----
-
 ## Acknowledgements
 
 - SEED-IV dataset provided by [BCMI Lab, Shanghai Jiao Tong University](https://bcmi.sjtu.edu.cn/)
