@@ -1,0 +1,49 @@
+[13:35:22] === Loading SEED-IV ===
+[13:35:22]   S01 | wins=2505 | dist=[723 632 629 521]
+[13:35:22]   S02 | wins=2505 | dist=[723 632 629 521]
+[13:35:22]   S03 | wins=2505 | dist=[723 632 629 521]
+[13:35:22]   S04 | wins=2505 | dist=[723 632 629 521]
+[13:35:22]   S05 | wins=2505 | dist=[723 632 629 521]
+[13:35:22]   S06 | wins=2505 | dist=[723 632 629 521]
+[13:35:22]   S07 | wins=2505 | dist=[723 632 629 521]
+[13:35:23]   S08 | wins=2505 | dist=[723 632 629 521]
+[13:35:23]   S09 | wins=2505 | dist=[723 632 629 521]
+[13:35:23]   S10 | wins=2505 | dist=[723 632 629 521]
+[13:35:23]   S11 | wins=2505 | dist=[723 632 629 521]
+[13:35:23]   S12 | wins=2505 | dist=[723 632 629 521]
+[13:35:23]   S13 | wins=2505 | dist=[723 632 629 521]
+[13:35:23]   S14 | wins=2505 | dist=[723 632 629 521]
+[13:35:23]   S15 | wins=2505 | dist=[723 632 629 521]
+[13:35:23] Loaded 15 subjects
+[13:35:23] Computing supervised class-mean prototypes...
+[13:35:24] Class sizes: [10845  9480  9435  7815]  |  σ²: [304.7 300.8 276.2 360. ]
+[13:35:24] ============================================================
+[13:35:24] AGENT: PPO_PAPER
+[13:35:24] ============================================================
+[13:42:48]   Ep  20/300 | loss=20.7025 | GPU=70MB | ETA=103.2min
+[13:51:14]   Ep  40/300 | loss=14.3789 | GPU=70MB | ETA=102.8min
+[13:55:24]   Checkpoint: /home/rahuldixit/aksh/rl_project/8model_rl/outputs/ppo_paper/checkpoints/ppo_paper_ep50.pt
+[13:59:34]   Ep  60/300 | loss=15.5340 | GPU=70MB | ETA=96.5min
+[14:08:00]   Ep  80/300 | loss=12.1213 | GPU=70MB | ETA=89.6min
+[14:16:26]   Ep 100/300 | loss=11.6964 | GPU=70MB | ETA=82.0min
+[14:16:26]   Checkpoint: /home/rahuldixit/aksh/rl_project/8model_rl/outputs/ppo_paper/checkpoints/ppo_paper_ep100.pt
+[14:28:01]   Ep 120/300 | loss=8.5261 | GPU=70MB | ETA=78.9min
+[14:37:06]   Ep 140/300 | loss=11.9729 | GPU=70MB | ETA=70.5min
+[14:41:22]   Checkpoint: /home/rahuldixit/aksh/rl_project/8model_rl/outputs/ppo_paper/checkpoints/ppo_paper_ep150.pt
+[14:45:31]   Ep 160/300 | loss=10.6395 | GPU=70MB | ETA=61.3min
+[14:53:58]   Ep 180/300 | loss=15.8835 | GPU=70MB | ETA=52.4min
+[15:02:25]   Ep 200/300 | loss=11.2213 | GPU=70MB | ETA=43.5min
+[15:02:25]   Checkpoint: /home/rahuldixit/aksh/rl_project/8model_rl/outputs/ppo_paper/checkpoints/ppo_paper_ep200.pt
+[15:10:40]   Ep 220/300 | loss=8.8553 | GPU=70MB | ETA=34.6min
+[15:14:59]   Ep 240/300 | loss=11.9950 | GPU=70MB | ETA=24.9min
+[15:16:58]   Checkpoint: /home/rahuldixit/aksh/rl_project/8model_rl/outputs/ppo_paper/checkpoints/ppo_paper_ep250.pt
+[15:18:59]   Ep 260/300 | loss=9.7144 | GPU=70MB | ETA=15.9min
+[15:22:58]   Ep 280/300 | loss=11.2695 | GPU=70MB | ETA=7.7min
+[15:26:56]   Ep 300/300 | loss=11.2909 | GPU=70MB | ETA=0.0min
+[15:26:56]   Checkpoint: /home/rahuldixit/aksh/rl_project/8model_rl/outputs/ppo_paper/checkpoints/ppo_paper_ep300.pt
+[15:26:56] Training done in 111.5 min
+[15:28:20] ppo_paper                           acc=43.12±9.22%  f1=42.51%
+[15:28:20] Saved: /home/rahuldixit/aksh/rl_project/8model_rl/outputs/ppo_paper/results/ppo_paper_results.json
+[15:28:20] 
+FINAL: acc=43.12±9.22%  f1=42.51%
+[15:28:20] vs paper 64.66%: -21.54%

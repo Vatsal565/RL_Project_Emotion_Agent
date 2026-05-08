@@ -1,0 +1,9 @@
+mega:   0%|          | 0/300 [00:00<?, ?it/s]mega:   0%|          | 0/300 [00:00<?, ?it/s]
+Traceback (most recent call last):
+  File "/home/rahuldixit/aksh/rl_project/8model_rl/code/mega.py", line 545, in <module>
+    main()
+  File "/home/rahuldixit/aksh/rl_project/8model_rl/code/mega.py", line 524, in main
+    agent.train_subject(fn_aug)
+  File "/home/rahuldixit/aksh/rl_project/8model_rl/code/mega.py", line 408, in train_subject
+    self.her.push(mega[i].cpu().numpy(),acts[i*G].item(),rews[i*G].item(),mega_n[i].cpu().numpy())
+RuntimeError: Can't call numpy() on Tensor that requires grad. Use tensor.detach().numpy() instead.
